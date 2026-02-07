@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+        <head>
+    <meta charset="UTF-8">
+    <title>
+        Basit Hesap Makinesi
+    </title>
+    <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+                
+    <div class="calculator-container">
+        <h3 style="margin-bottom: 15px; text-align: center;">Ödev 3: Basit Hesap Makinesi</h3>
+        <h4 style="margin-bottom: 10px; text-align: center;"> NIBGAT X HSD
+
+        </h4>
+        <div class="input-group">
+            <input type="number" id="num1" placeholder="Sayı 1">
+            <input type="number" id="num2" placeholder="Sayı 2">
+        </div>
+
+        <div class="button-group">
+            <button onclick="calculate('+')">+</button>
+            <button onclick="calculate('-')">-</button>
+            <button onclick="calculate('*')">*</button>
+            <button onclick="calculate('/')">/</button>
+        </div>
+
+        <div class="result-group">
+            <input type="text" id="result" readonly placeholder="Sonuç">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
